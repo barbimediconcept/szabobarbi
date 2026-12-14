@@ -1,0 +1,2 @@
+# szabobarbi
+tanulas
